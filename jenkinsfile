@@ -1,0 +1,11 @@
+node{
+    stage('Git Clone')
+    {
+     git branch: 'main', url: 'https://github.com/PRATHIBA0104/Prathiba.git'
+    }
+    stage('Execute java')
+    {
+     bat '''javac Prathiba.java
+java Prathiba'''
+    }
+}
